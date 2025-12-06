@@ -1,0 +1,69 @@
+# -----------------------
+# Python / FastAPI
+# -----------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.db
+instance/
+.env
+.venv/
+venv/
+ENV/
+*.sqlite3
+
+# Ignore local settings
+*.local
+
+# VS Code settings
+.vscode/
+
+# Byte-compiled / packages
+*.egg-info/
+.eggs/
+
+# -----------------------
+# Node / React (Vite)
+# -----------------------
+node_modules/
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Environment files
+.env.local
+.env.development.local
+.env.production.local
+.env.test.local
+.venv/
+
+# -----------------------
+# Operating System Files
+# -----------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------
+# Logs
+# -----------------------
+logs/
+*.log
+
+# -----------------------
+# Build + cache
+# -----------------------
+.cache/
+.npm/
+.yarn/
+.pnp/
+.pnp.js
+
+# -----------------------
+# Python tooling
+# -----------------------
+.coverage
+htmlcov/
+mypy_cache/
+pytest_cache/
